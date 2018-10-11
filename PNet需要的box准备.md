@@ -1,5 +1,4 @@
-# 数据准备
-## PNet需要的box准备
+# PNet需要的box准备
 使用[WIDER_train](http://mmlab.ie.cuhk.edu.hk/projects/WIDERFace/)作为数据集产生PNet需要的box，具体流程如下：
 
 * 生成负的box（negative box）
@@ -52,7 +51,6 @@ GT的框
 
 ![](images/all_draw.jpg)
 
-## 带有landmark的数据集准备
 
 
 
